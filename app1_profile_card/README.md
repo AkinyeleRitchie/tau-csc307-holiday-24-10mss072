@@ -1,17 +1,40 @@
-# app1_profile_card
+# TAU-CSC 307 Holiday Practical Assignment
 
-A new Flutter project.
+**Name:** Akinyele Ritchie A.  
+**Matric No:** 24/10MSS072  
+**Department:** Software Engineering (300 Level)  
+**Flutter version:** 3.50.1 (stable)
 
-## Getting Started
+As a Software Engineering student, I built two of the four apps.
 
-This project is a starting point for a Flutter application.
+## App 1: Student Digital ID & Profile Card
+- Glass-style profile card with light and dark mode
+- Contacts that copy when tapped
+- Skills, interests and expandable academic info
 
-A few resources to get you started if this is your first Flutter project:
+| Light | Dark |
+|---|---|
+| ![Light](app1_profile_card/screenshots/light.png) | ![Dark](app1_profile_card/screenshots/dark.png) |
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## App 2: Smart Unit & CGPA Calculator
+- Converts temperature, length and weight
+- Calculates GPA on a 5-point scale
+- Adds and removes courses, with input validation
+- Unit tests for the calculations
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+| Converter | CGPA |
+|---|---|
+| ![Converter](app2_unit_converter/screenshots/converter.png) | ![CGPA](app2_unit_converter/screenshots/cgpa.png) |
+
+## Project Structure
+- `app1_profile_card/lib/`: `main.dart` and `screens/`
+- `app2_unit_converter/lib/`: `main.dart`, `calc.dart` and `screens/`
+
+## How to Run
+```bash
+cd app1_profile_card   # or app2_unit_converter
+flutter pub get
+flutter run -d edge
+```
+
+To run the tests, use `flutter test` inside `app2_unit_converter`.

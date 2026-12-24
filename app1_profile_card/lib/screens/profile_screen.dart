@@ -32,6 +32,22 @@ class ProfileScreen extends StatelessWidget {
                       "I'm a student at TAU learning mobile app development with Flutter. I enjoy building simple, useful apps.",
                       textAlign: TextAlign.center,
                     ),
+                    const Divider(height: 32),
+                    const ListTile(
+                      leading: Icon(Icons.email),
+                      title: Text('Email'),
+                      subtitle: Text('rolandritchie588@gmail.com'),
+                    ),
+                    const ListTile(
+                      leading: Icon(Icons.phone),
+                      title: Text('Phone'),
+                      subtitle: Text('0900 000 0000'),
+                    ),
+                    const ListTile(
+                      leading: Icon(Icons.code),
+                      title: Text('GitHub'),
+                      subtitle: Text('AkinyeleRitchie'),
+                    ),
                   ],
                 ),
               ),

@@ -1,30 +1,20 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
+import 'package:app2_unit_converter/calc.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:material_ui/material_ui.dart';
-
-import 'package:app2_unit_converter/main.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+  test('converts temperature', () {
+    expect(convert('Temperature', 100, '°C', '°F'), 212);
+    expect(convert('Temperature', 32, '°F', '°C'), 0);
+  });
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+  test('converts length and weight', () {
+    expect(convert('Length', 1, 'm', 'cm'), closeTo(100, 0.001));
+    expect(convert('Weight', 1, 'kg', 'lb'), closeTo(2.2046, 0.001));
+  });
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
-
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+  test('calculates GPA', () {
+    const courses = [Course('CSC 307', 3, 'A'), Course('GST 301', 2, 'C')];
+    expect(gpa(courses), closeTo(4.2, 0.001));
+    expect(gpa([]), 0);
   });
 }
